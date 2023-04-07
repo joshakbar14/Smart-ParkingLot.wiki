@@ -4,7 +4,7 @@ This page is a real-time intelligent parking application for a compulsory projec
 
 The product is an intelligent parking solution named **SpaceIT** that automatically check available parking space and return a guidance path and booking code to the user for the designated area.
 
-Insert Picture about intelligent parking system
+![SpaceIT](https://user-images.githubusercontent.com/56721954/230675920-434919a5-b2d2-4fbf-88ce-b5bcafd6aab8.png)
 
 Key Features​ of SpaceIt:
 * Showing designated parking spot ​
