@@ -88,3 +88,8 @@ int main()
     }
     return 0;
 }
+
+**Dependencies**
+1. MFRC522.cpp
+2. BCM2835.h
+3. PIGPIO
