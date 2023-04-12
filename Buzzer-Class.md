@@ -1,12 +1,10 @@
-# **Buzzer Class**
-
 This code is to lead the user to park in the correct spot by informing it through Buzzer. If the user park in the right spot then the buzzer will turn off, meanwhile if the user has not parked in the right spot, then the buzzer will turn on until the car parked in the designated spot
 
 //This code is to lead the user to car in the correct spot by informing it through Buzzer
 //If user park in the right spot; the buzzer will turn off
 //If user has not park in the right spot; the buzzer will turn on until the car park in designated spot
 
-## Code
+# Code
 #include <stdio.h>
 #include <pigpio.h>
 #include <iostream>
@@ -55,7 +53,7 @@ void Buzzer::draw()
   }
 }
 
-## **Dependencies**
+# Dependencies
 /*
 This is free and unencumbered software released into the public domain.
 
