@@ -1,5 +1,4 @@
-# Parking Lot Class
-## Code
+# Code
 
 #include <stdio.h>
 #include <pigpio.h>
@@ -106,7 +105,7 @@ int parkingLot::get_spotavaliability()
     return -1;
 }
 
-## Dependencies
+# Dependencies
 
 /*
 This is free and unencumbered software released into the public domain.
