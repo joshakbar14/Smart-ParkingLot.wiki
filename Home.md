@@ -12,7 +12,7 @@ Key Features​ of SpaceIt:
 * Showing available spaces (real-time)​
 * Identify the designated spot (right/wrong) (real-time)​
 
-1. [What is Space It](https://github.com/joshakbar14/Smart-ParkingLot/wiki)
+1. [What is Space It](https://github.com/joshakbar14/Smart-ParkingLot/wiki#what-is-space-iti)
 2. 
 
 ### What is Space It?
