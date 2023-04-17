@@ -7,8 +7,7 @@ The product is an intelligent parking solution named **SpaceIT** that automatica
 ![SpaceIT](https://user-images.githubusercontent.com/56721954/230675920-434919a5-b2d2-4fbf-88ce-b5bcafd6aab8.png)
 
 Key Features​ of SpaceIt:
-* Showing designated parking spot ​
+* Showing designated parking spot
 * Identify the car's owner​
 * Showing available spaces (real-time)​
 * Identify the designated spot (right/wrong) (real-time)​
-* In/out time record (real-time)​
