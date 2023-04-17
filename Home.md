@@ -14,7 +14,7 @@ Key Features​ of SpaceIt:
 
 1. [What is Space It](https://github.com/joshakbar14/Smart-ParkingLot/wiki#what-is-space-iti)
 2. [What is the need for Space It?](https://github.com/joshakbar14/Smart-ParkingLot/wiki#need-for-space-it)
-3.[How does Space It solve the problem?](https://github.com/joshakbar14/Smart-ParkingLot/wiki#how-does-space-it-solve-the-problem)
+3. [How does Space It solve the problem?](https://github.com/joshakbar14/Smart-ParkingLot/wiki#how-does-space-it-solve-the-problem)
 4. [How is Goal achieved?](https://github.com/joshakbar14/Smart-ParkingLot/wiki#how-is-the-goal-achieved)
 
 ### What is Space It?
