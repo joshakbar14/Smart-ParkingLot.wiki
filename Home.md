@@ -13,12 +13,14 @@ Key Features​ of SpaceIt:
 * Identify the designated spot (right/wrong) (real-time)​
 
 1. [What is Space It](https://github.com/joshakbar14/Smart-ParkingLot/wiki#what-is-space-iti)
-2. 
+2. [What is the need for Space It?](https://github.com/joshakbar14/Smart-ParkingLot/wiki#need-for-space-it)
+3.[How does Space It solve the problem?](https://github.com/joshakbar14/Smart-ParkingLot/wiki#how-does-space-it-solve-the-problem)
+4. [How is Goal achieved?](https://github.com/joshakbar14/Smart-ParkingLot/wiki#how-is-the-goal-achieved)
 
 ### What is Space It?
 The future of parking has arrived! Intelligent parking lots are transforming the manner in which we park our vehicles, resulting in a quicker, more comfortable, and more environmentally friendly experience than ever before. Utilizing cutting-edge sensors, instantaneous data analysis, and innovative technology, intelligent parking lots deliver a smooth parking experience to drivers while decreasing traffic congestion, air pollution, and idle time. Whether you're a busy commuter, a frequent shopper, or simply seeking a trouble-free parking alternative, intelligent parking lots provide the answer. Don't miss the opportunity to participate in the parking revolution and enjoy the parking experience of the future!
 
-### Need for Space It?
+### What is the need for Space It?
 There are various reasons for the implementation of smart parking lots. Firstly, conventional parking systems are often slow and ineffective, leading to traffic congestion and wasted time for drivers. Smart parking lots solve this problem by optimizing parking spaces and providing drivers with real-time information on available spots, resulting in a faster and more convenient parking experience.
 
 Secondly, traditional parking systems contribute to air pollution and carbon emissions, as drivers spend time looking for a parking space. Smart parking lots address this issue by directing drivers to available spots, reducing emissions and improving air quality.
