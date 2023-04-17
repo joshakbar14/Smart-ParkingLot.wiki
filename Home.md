@@ -11,3 +11,5 @@ Key Features​ of SpaceIt:
 * Identify the car's owner​
 * Showing available spaces (real-time)​
 * Identify the designated spot (right/wrong) (real-time)​
+
+1. [What is Space It](https://github.com/joshakbar14/Smart-ParkingLot/wiki/What-is-Space-It)
