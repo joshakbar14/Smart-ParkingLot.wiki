@@ -9,7 +9,7 @@
 
 
 
-### Main Class
+## Main Class
 Main working class
 
 This class function as the main callable program for CMake
@@ -17,9 +17,9 @@ This class function as the main callable program for CMake
 
 
 
-### Parking Lot Class
-**Code** <br />
-# Code
+## Parking Lot Class
+### Code <br />
+
 
 #include <stdio.h>
 #include <pigpio.h>
@@ -126,7 +126,7 @@ int parkingLot::get_spotavaliability()
     return -1;
 }
 
-# Dependencies
+### Dependencies
 
 /*
 This is free and unencumbered software released into the public domain.
