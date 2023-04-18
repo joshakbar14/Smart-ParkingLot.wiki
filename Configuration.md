@@ -1,4 +1,4 @@
-# [Content](https://github.com/joshakbar14/Smart-ParkingLot/wiki/_new#content)
+# Content
 ***
 
 
