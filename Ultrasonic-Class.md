@@ -1,4 +1,4 @@
-# Code
+### Code
 /*
  * Modified Python Code --> CPP for use in ultrasonic sensor
  * HC-SR04
@@ -117,7 +117,7 @@ void ultrasonicSensorClass::stop(){
 	//gpioSetISRFuncEx(led_pin, EITHER_EDGE, -1, NULL, (void*)this);
 }
 
-# Dependencies
+### Dependencies
 /*
 This is free and unencumbered software released into the public domain.
 
