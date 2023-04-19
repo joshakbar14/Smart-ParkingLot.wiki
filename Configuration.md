@@ -6700,8 +6700,6 @@ after this command is issued.
 
 #endif
 
-
-
 ***
 
 
@@ -6724,11 +6722,11 @@ This code is to lead the user to park in the correct spot by informing it throug
 
 
 ## QR Code Class
-# Code
+### Code
 
 xxx
 
-# Dependencies
+### Dependencies
 /*
 This is free and unencumbered software released into the public domain.
 
