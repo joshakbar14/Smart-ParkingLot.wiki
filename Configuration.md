@@ -6705,16 +6705,16 @@ after this command is issued.
 ***
 
 
-### RFID Class
+## RFID Class
 
 ***
 
-### Ultrasonic Class
+## Ultrasonic Class
 
 ***
 
 
-### Buzzer Class
+## Buzzer Class
 This code is to lead the user to park in the correct spot by informing it through Buzzer. If the user park in the right spot then the buzzer will turn off, meanwhile if the user has not parked in the right spot, then the buzzer will turn on until the car is parked in the designated spot.
 
 **Dependencies**
@@ -6723,13 +6723,13 @@ This code is to lead the user to park in the correct spot by informing it throug
 ***
 
 
-### QR Code Class
+## QR Code Class
 
 
 ***
 
 
-### Window Class
-
+## Window Class
+Window Class Pigpio
 
 ***
